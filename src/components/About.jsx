@@ -49,7 +49,7 @@ export default function About() {
                 >
                     <h2 className="text-3xl md:text-5xl font-bold mb-4">About Me</h2>
                     <p className="text-[var(--color-text-secondary)] max-w-2xl mx-auto">
-                        Dedicated Software Engineer with a passion for AI Agents and Full Stack Development.
+                        Software Engineer | AI Agent Developer | Full Stack Developer | Photographer
                     </p>
                 </motion.div>
 
@@ -73,9 +73,9 @@ export default function About() {
                             </div>
                             <h3 className="text-2xl font-bold mb-4">Who I am</h3>
                             <p className="text-[var(--color-text-secondary)] mb-6 leading-relaxed">
-                                I am a dedicated Software Engineer with 2 years of experience in designing, developing, and optimizing software solutions.
-                                Skilled in analyzing requirements, solving complex problems, and delivering reliable results.
-                                Strong team player committed to learning and applying innovative approaches to enhance product quality and performance.
+                                Dedicated Software Engineer with 3 years of experience in designing, developing, and optimizing software solutions. Skilled
+                                in analyzing requirements, solving complex problems, and delivering reliable results. Strong team player with a focus on collaboration, efficiency, and continuous improvement.
+                                Committed to learning and applying innovative approaches to enhance product quality and performance.
                             </p>
 
                             <div className="grid grid-cols-2 gap-4">

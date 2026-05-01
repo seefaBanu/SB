@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
+import { Download } from 'lucide-react';
 
 export default function Hero() {
     return (
@@ -27,8 +28,7 @@ export default function Hero() {
                     </h1>
 
                     <p className="text-lg md:text-xl text-[var(--color-text-secondary)] max-w-2xl mx-auto mb-10 leading-relaxed">
-                        Dedicated Software Engineer with 2 years of experience in designing, developing, and optimizing software solutions.
-                        Skilled in Angular, Next.js, and AI Agents.
+                        Software Engineer | AI Agent Developer | Full Stack Developer | Photographer
                     </p>
 
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4">
@@ -40,6 +40,7 @@ export default function Hero() {
                         >
                             View Work
                         </motion.a>
+
                         <motion.a
                             href="#contact"
                             whileHover={{ scale: 1.05 }}
@@ -47,6 +48,16 @@ export default function Hero() {
                             className="px-8 py-4 rounded-full bg-white text-black border border-gray-200 font-medium hover:bg-gray-50 transition-colors shadow-sm"
                         >
                             Contact Me
+                        </motion.a>
+
+                        <motion.a
+                            href="/Seefa Banu.pdf"
+                            download
+                            whileHover={{ scale: 1.05 }}
+                            whileTap={{ scale: 0.95 }}
+                            className="px-8 py-4 rounded-full bg-[var(--color-accent)] text-white font-medium hover:bg-[var(--color-accent-hover)] transition-colors shadow-lg"
+                        >
+                            Download CV
                         </motion.a>
                     </div>
                 </motion.div>

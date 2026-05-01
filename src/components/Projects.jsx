@@ -33,7 +33,7 @@ const projects = [
     {
         title: 'Support Service Level Scopes',
         category: 'Backend',
-        image: 'https://images.unsplash.com/photo-1558494949-ef526b0042a0?q=80&w=2070&auto=format&fit=crop', // Server/Backend image
+        image: '/images/m2m.png',
         description: 'Authorization feature for WSO2 Choreo STS using client credentials flow. Implemented role-to-application mapping with Ballerina.',
         techStack: ['Java', 'Ballerina', 'React', 'MSSQL'],
         link: '#',
